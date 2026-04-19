@@ -35,7 +35,7 @@ Full-stack developer building SaaS and e-commerce products for the Algerian mark
 
 - 🌐 Portfolio: *coming soon*
 - 💼 Open to freelance & collaboration on Algerian-market products
-- 📧 [your-email@example.com]
+- 📧 aymenhassou@gmail.com
 
 ---
 
