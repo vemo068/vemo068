@@ -1,53 +1,41 @@
-# AYMEN HASSOUNA
-**Full-Stack, Mobile & Desktop Software Engineer | IT Manager**  
-Remote (UTC+1) · aymenhassou@gmail.com · [github.com/vemo068](https://github.com/vemo068) · [vmshop.app](https://vmshop.app)
+# Hi, I'm Aymen Hassouna 👋
+
+Full-Stack, Mobile & Desktop Software Engineer · IT Manager (Remote · UTC+1)  
+Building production SaaS, e-commerce, offline-first desktop tools, and local-AI applications.
 
 ---
 
-## SUMMARY
-Product-driven Full-Stack, Mobile, and Desktop Software Engineer with **4+ years** of hands-on experience shipping production SaaS, e-commerce, offline-first desktop, and local-AI applications end-to-end. Proven across **TypeScript, JavaScript, React, Next.js, Node.js, PostgreSQL/Supabase, Flutter/Dart, Electron, Tauri, Python, and Java**. Strong background in multi-tenant architectures, third-party API integrations, database tooling, and lean cloud deployments.
+### 🚀 Featured Products & Projects
+
+**[VM Shop](https://vmshop.app)** — Multi-tenant SaaS e-commerce platform enabling small sellers to launch online stores in minutes with custom subdomains, a companion Flutter mobile app, and a shared marketplace.  
+`Next.js 14` · `React` · `TypeScript` · `Node.js / Express` · `PostgreSQL / Supabase` · `Flutter` · `Vercel` · `Railway`
+
+**[AESTHETECH](https://aesthetech.dz)** — Production e-commerce store featuring full ECOTRACK logistics API integration, dynamic regional shipping calculation, and a custom event-driven checkout flow.  
+`Next.js 14` · `TypeScript` · `Supabase` · `ECOTRACK API`
+
+**[DocMind](https://github.com/vemo068/docmind)** — Privacy-first offline desktop AI app for searching and analyzing private PDFs and images locally with streaming LLM inference, OCR, and Arabic/French/English support.  
+`Tauri` · `React` · `Vite` · `Ollama (Qwen2.5 3B)` · `PDF.js` · `Tesseract.js OCR` · `IndexedDB`
+
+**[DualBase Manager](https://github.com/vemo068/flutter_db_access_dbf)** — Trilingual (EN/FR/AR) Flutter Desktop database suite for inspecting legacy DBF files (read-only) and managing Microsoft Access (`.accdb`) CRUD workflows.  
+`Flutter Desktop` · `Dart` · `DBF` · `MS Access`
+
+**[Supérette Plus](https://github.com/vemo068/superette-plus)** — Offline-first Windows Point-of-Sale (POS) desktop app built for retail minimarkets with bilingual FR/AR UX and automated verification tests.  
+`Electron` · `JavaScript` · `LowDB` · `Windows NSIS`
 
 ---
 
-## TECHNICAL SKILLS
-- **Languages:** TypeScript, JavaScript (ES6+), Dart, SQL, Python, Java
-- **Web & Frontend:** Next.js 14 (App Router), React, Vite, Tailwind CSS, HTML5, CSS3, i18n (AR/FR/EN)
-- **Backend & Databases:** Node.js, Express.js, PostgreSQL, Supabase (Auth, Postgres, Storage), REST APIs, IndexedDB, LowDB, DBF / MS Access
-- **Mobile & Desktop:** Flutter (Android, Windows, Web), Tauri, Electron, Tesseract.js OCR, Local LLMs (Ollama / Qwen2.5)
-- **Infrastructure & Tools:** Vercel, Railway, Git, GitHub, Gradle, Electron Builder, NSIS Packaging
+### 🛠 Tech Stack
+
+- **Languages:** TypeScript, JavaScript, Dart, SQL, Python, Java
+- **Frontend & Web:** Next.js 14, React, Vite, Tailwind CSS, i18n (AR/FR/EN)
+- **Backend & Data:** Node.js, Express, PostgreSQL, Supabase, REST APIs, IndexedDB, LowDB
+- **Mobile, Desktop & AI:** Flutter (Android, Windows, Web), Tauri, Electron, Ollama, Tesseract.js OCR
+- **Infrastructure:** Vercel, Railway, Supabase Storage, Git / GitHub
 
 ---
 
-## EXPERIENCE & SHIPPED PRODUCTS
+### 📫 Get in Touch
 
-### **IT Manager & Internal Software Architect** *(2024 – Present · Remote / Algeria)*
-- Led technical architecture and development of internal operational software suites across desktop, web, and mobile platforms.
-- **DualBase Manager (`flutter_db_access_dbf`):** Architected and shipped a trilingual (EN/FR/AR) Flutter Desktop database suite supporting read-only legacy **DBF** inspection and full **Microsoft Access (`.accdb`) CRUD** operations.
-- **Operations & Inventory Suite (`inventaire_cnas`, `cnas_dashboard`, `e_chifa_scanner`, `comfortable_attendance01`):** Built cross-platform Flutter apps for asset inventory management, operational analytics dashboards, barcode/QR/NFC scanning, and staff attendance tracking.
-
-### **Founder & Full-Stack / Mobile Engineer — VM Shop** | [vmshop.app](https://vmshop.app) *(2025 – Present · Remote)*
-- Architected a multi-tenant SaaS e-commerce platform enabling small merchants to launch online storefronts in minutes with automated **custom subdomain routing** and a shared marketplace.
-- Engineered the full-stack web platform with **Next.js 14, React, TypeScript, Tailwind CSS, Node.js/Express, and PostgreSQL/Supabase**.
-- Built a companion **Flutter (Android)** mobile app backed by a unified API and Supabase Storage, deployed cleanly on **Vercel** and **Railway** for minimal operational overhead.
-
-### **Full-Stack Developer — AESTHETECH** | [aesthetech.dz](https://aesthetech.dz) *(2025 – Present · Remote)*
-- Built and deployed a production e-commerce web application using **Next.js 14, TypeScript, and Supabase**.
-- Integrated the **ECOTRACK logistics API** for automated delivery dispatch, order tracking, and dynamic regional (wilaya/commune) shipping calculation.
-- Implemented a custom **event-driven checkout workflow** for reliable order validation and state transitions.
-
----
-
-## SELECTED OPEN-SOURCE & ENGINEERING PROJECTS
-
-- **DocMind — Offline Local AI Document Search** | [github.com/vemo068/docmind](https://github.com/vemo068/docmind) *(2026)*  
-  Built a privacy-first desktop app (**Tauri, React, Vite, Ollama / Qwen2.5 3B**) enabling fully offline AI search and analysis across PDFs and images using **PDF.js**, **Tesseract.js OCR**, streaming LLM inference, IndexedDB caching, and Arabic/French/English i18n.
-- **Supérette Plus — Offline Retail POS Desktop App** | [github.com/vemo068/superette-plus](https://github.com/vemo068/superette-plus) *(2026)*  
-  Developed an offline-first Windows point-of-sale application (**Electron, JavaScript, LowDB, Electron Store**) packaged as portable and NSIS installers with bilingual (FR/AR) UX and automated verification test scripts.
-- **Charikati & Automation Systems** | [github.com/vemo068/charikati_back](https://github.com/vemo068/charikati_back) · [new-bot-2023](https://github.com/vemo068/new-bot-2023) *(2022 – 2023)*  
-  Built a **Java / Gradle** backend paired with Flutter web/mobile clients (`charikati`) and a **Python** automation bot integrating Telegram, web scraping, and Google Sheets synchronization.
-
----
-
-## LANGUAGES & AVAILABILITY
-- **Languages:** Arabic (Native), French (Fluent), English (Professional Working Proficiency)
-- **Availability:** Worldwide Remote · Flexible / Part-Time / Contract · Independent Contractor (UTC+1)
+- 💼 Open to **worldwide remote, part-time, freelance & contract** engineering roles
+- 📧 aymenhassou@gmail.com
+- 🌐 [vmshop.app](https://vmshop.app)
