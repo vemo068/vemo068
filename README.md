@@ -13,6 +13,8 @@ Building production SaaS, e-commerce, offline-first desktop tools, and local-AI 
 
 #### 🚀 Featured Products & Projects
 
+- **[VM Avocat](https://vmds-portfolio.vercel.app/en/work/vm-avocat)** — Bilingual (Arabic RTL & French LTR) desktop legal practice management suite for law firms featuring 360° case tracking, hearings calendar, statutory appeal deadlines calculator, official Arabic PDF fee receipts, Excel import/export, and PostgreSQL LAN sync.  
+  `Flutter Desktop` · `Dart` · `PostgreSQL` · `GetX` · `PDF Generation` · `Excel/CSV`
 - **[VM Shop](https://vmshop.app)** — Multi-tenant SaaS e-commerce platform enabling small sellers to launch online stores in minutes with custom subdomains, a companion Flutter mobile app, and a shared marketplace.  
   `Next.js 14` · `React` · `TypeScript` · `Node.js / Express` · `PostgreSQL / Supabase` · `Flutter` · `Vercel` · `Railway`
 - **[AESTHETECH](https://aesthetech.dz)** — Production e-commerce store featuring full ECOTRACK logistics API integration, dynamic regional shipping calculation, and a custom event-driven checkout flow.  
@@ -54,6 +56,7 @@ Building production SaaS, e-commerce, offline-first desktop tools, and local-AI 
 #### 🚀 أبرز المنتجات والمشاريع
 
 <ul dir="rtl">
+  <li dir="rtl"><strong>نظام <a href="https://vmds-portfolio.vercel.app/ar/work/vm-avocat">VM Avocat</a></strong> — منصة سطح مكتب احترافية ثنائية اللغة (عربي/فرنسي) لإدارة مكاتب المحاماة: ملفات القضايا 360°، رزنامة الجلسات، حاسبة آجال الطعن القانونية، الأتعاب ووصولات PDF رسمية، والعمل عبر شبكة محلية PostgreSQL LAN.</li>
   <li dir="rtl"><strong>منصة <a href="https://vmshop.app">VM Shop</a></strong> — منصة SaaS للتجارة الإلكترونية ببنية متعددة المستأجرين تتيح للتجار إطلاق متاجرهم خلال دقائق مع نطاقات فرعية مخصصة، وتطبيق هاتف Flutter، وسوق مشترك.</li>
   <li dir="rtl"><strong>متجر <a href="https://aesthetech.dz">AESTHETECH</a></strong> — متجر إلكتروني متكامل مع ربط API لشركة التوصيل ECOTRACK، وحساب أسعار الشحن حسب الولاية والبلدية، ومسار طلبات قائم على الأحداث.</li>
   <li dir="rtl"><strong>تطبيق <a href="https://github.com/vemo068/docmind">DocMind</a></strong> — تطبيق سطح مكتب بالذكاء الاصطناعي يعمل بالكامل دون إنترنت للبحث وتحليل ملفات PDF والصور بخصوصية تامة مع OCR ودعم العربية والفرنسية والإنجليزية.</li>
