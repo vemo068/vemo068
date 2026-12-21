@@ -42,25 +42,30 @@ Building production SaaS, e-commerce, offline-first desktop tools, and local-AI 
 
 <a name="arabic"></a>
 
-<div dir="rtl">
+<div dir="rtl" align="right">
 
 ### مهندس برمجيات متكامل (Full-Stack) وتطبيقات الهاتف وسطح المكتب · مدير نظم المعلومات
-أبني منصات SaaS، ومتاجر إلكترونية، وتطبيقات سطح مكتب تعمل دون إنترنت، وتطبيقات ذكاء اصطناعي محلية (`العمل عن بُعد · UTC+1 · عربي / فرنسي / إنجليزي`).
 
-🌐 **معرض الأعمال:** [vmds-portfolio.vercel.app](https://vmds-portfolio.vercel.app/ar) · 📧 **البريد:** aymenhassou@gmail.com
+أبني منصات SaaS، ومتاجر إلكترونية، وتطبيقات سطح مكتب تعمل دون إنترنت، وتطبيقات ذكاء اصطناعي محلية (العمل عن بُعد · UTC+1 · عربي / فرنسي / إنجليزي).
+
+🌐 **معرض الأعمال:** [vmds-portfolio.vercel.app/ar](https://vmds-portfolio.vercel.app/ar) · 📧 **البريد الإلكتروني:** aymenhassou@gmail.com
 
 #### 🚀 أبرز المنتجات والمشاريع
 
-- **[VM Shop](https://vmshop.app)** — منصة SaaS للتجارة الإلكترونية ببنية متعددة المستأجرين تتيح للتجار إطلاق متاجرهم خلال دقائق مع نطاقات فرعية مخصصة، وتطبيق هاتف Flutter، وسوق مشترك.
-- **[AESTHETECH](https://aesthetech.dz)** — متجر إلكتروني متكامل مع ربط API لشركة التوصيل ECOTRACK، وحساب أسعار الشحن حسب الولاية والبلدية، ومسار طلبات قائم على الأحداث.
-- **[DocMind](https://github.com/vemo068/docmind)** — تطبيق سطح مكتب بالذكاء الاصطناعي يعمل بالكامل دون إنترنت للبحث وتحليل ملفات PDF والصور بخصوصية تامة مع OCR ودعم العربية والفرنسية والإنجليزية.
-- **[DualBase Manager](https://github.com/vemo068/flutter_db_access_dbf)** — برنامج سطح مكتب ثلاثي اللغات بـ Flutter لاستعراض قواعد بيانات DBF القديمة وإدارة قواعد Microsoft Access (.accdb) بعمليات CRUD كاملة.
-- **[Supérette Plus](https://github.com/vemo068/superette-plus)** — نظام نقاط بيع (POS) يعمل دون إنترنت لنظام Windows بواجهتين عربية وفرنسية وحزم تثبيت NSIS.
+<ul dir="rtl">
+  <li dir="rtl"><strong>منصة <a href="https://vmshop.app">VM Shop</a></strong> — منصة SaaS للتجارة الإلكترونية ببنية متعددة المستأجرين تتيح للتجار إطلاق متاجرهم خلال دقائق مع نطاقات فرعية مخصصة، وتطبيق هاتف Flutter، وسوق مشترك.</li>
+  <li dir="rtl"><strong>متجر <a href="https://aesthetech.dz">AESTHETECH</a></strong> — متجر إلكتروني متكامل مع ربط API لشركة التوصيل ECOTRACK، وحساب أسعار الشحن حسب الولاية والبلدية، ومسار طلبات قائم على الأحداث.</li>
+  <li dir="rtl"><strong>تطبيق <a href="https://github.com/vemo068/docmind">DocMind</a></strong> — تطبيق سطح مكتب بالذكاء الاصطناعي يعمل بالكامل دون إنترنت للبحث وتحليل ملفات PDF والصور بخصوصية تامة مع OCR ودعم العربية والفرنسية والإنجليزية.</li>
+  <li dir="rtl"><strong>برنامج <a href="https://github.com/vemo068/flutter_db_access_dbf">DualBase Manager</a></strong> — برنامج سطح مكتب ثلاثي اللغات بـ Flutter لاستعراض قواعد بيانات DBF القديمة وإدارة قواعد Microsoft Access (.accdb) بعمليات CRUD كاملة.</li>
+  <li dir="rtl"><strong>نظام <a href="https://github.com/vemo068/superette-plus">Supérette Plus</a></strong> — نظام نقاط بيع (POS) يعمل دون إنترنت لنظام Windows بواجهتين عربية وفرنسية وحزم تثبيت NSIS.</li>
+</ul>
 
 #### 📫 للتواصل
 
-- 🌐 معرض الأعمال: [vmds-portfolio.vercel.app/ar](https://vmds-portfolio.vercel.app/ar)
-- 💼 متاح لفرص **العمل عن بُعد عالمياً، الدوام الجزئي، والعمل الحر والعقود التقنية**
-- 📧 aymenhassou@gmail.com
+<ul dir="rtl">
+  <li dir="rtl">🌐 <strong>معرض الأعمال:</strong> <a href="https://vmds-portfolio.vercel.app/ar">vmds-portfolio.vercel.app/ar</a></li>
+  <li dir="rtl">💼 متاح لفرص <strong>العمل عن بُعد عالمياً، الدوام الجزئي، والعمل الحر والعقود التقنية</strong></li>
+  <li dir="rtl">📧 <a href="mailto:aymenhassou@gmail.com">aymenhassou@gmail.com</a></li>
+</ul>
 
 </div>
