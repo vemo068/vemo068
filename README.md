@@ -35,6 +35,7 @@ Building production SaaS, e-commerce, offline-first desktop tools, and local-AI 
 #### 📫 Get in Touch
 
 - 🌐 Portfolio: [vmds-portfolio.vercel.app](https://vmds-portfolio.vercel.app)
+- 📸 Instagram: [@vmdigitalsolutions](https://www.instagram.com/vmdigitalsolutions/)
 - 💼 Open to **worldwide remote, part-time, freelance & contract** engineering roles
 - 📧 aymenhassou@gmail.com
 
@@ -64,6 +65,7 @@ Building production SaaS, e-commerce, offline-first desktop tools, and local-AI 
 
 <ul dir="rtl">
   <li dir="rtl">🌐 <strong>معرض الأعمال:</strong> <a href="https://vmds-portfolio.vercel.app/ar">vmds-portfolio.vercel.app/ar</a></li>
+  <li dir="rtl">📸 <strong>إنستغرام:</strong> <a href="https://www.instagram.com/vmdigitalsolutions/">@vmdigitalsolutions</a></li>
   <li dir="rtl">💼 متاح لفرص <strong>العمل عن بُعد عالمياً، الدوام الجزئي، والعمل الحر والعقود التقنية</strong></li>
   <li dir="rtl">📧 <a href="mailto:aymenhassou@gmail.com">aymenhassou@gmail.com</a></li>
 </ul>
